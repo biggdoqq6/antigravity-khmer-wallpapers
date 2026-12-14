@@ -1,0 +1,4 @@
+{
+  "version": "1.3.2",
+  "notes": "Antigravity Khmer Wallpapers — Angkor Edition v1.3.2 by Heang: Fixed Terminal popup on Antigravity exit! Ignores stale already-installed electron-updater pending installers via SHA-512 + timestamp comparison, replaces direct detached console spawning with a zero-flash native Windows GUI silent launcher (wscript.exe //B //NoLogo) + windowsHide:true on all child checks, and keeps all 110 Themes, 11 Styles, 7 Live WASAPI Audio EQs, and Auto-Persist."
+}
